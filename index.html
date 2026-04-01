@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Rejestracja</title>
+<link rel="stylesheet" href="style.css"
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h2>Formularz rejestracji</h2>
+
+<form id="form">
+    <label>Imię:</label>
+    <input type="text" id="name">
+    <div class="error" id="nameError"></div>
+
+    <label>Email:</label>
+    <input type="text" id="email">
+    <div class="error" id="emailError"></div>
+
+    <label>Hasło:</label>
+    <input type="password" id="password">
+    <div class="error" id="passwordError"></div>
+
+    <label>Powtórz hasło:</label>
+    <input type="password" id="confirmPassword">
+    <div class="error" id="confirmError"></div>
+
+    <button id="submitBtn" disabled>Zarejestruj</button>
+</form>
+</body>
+</html>
